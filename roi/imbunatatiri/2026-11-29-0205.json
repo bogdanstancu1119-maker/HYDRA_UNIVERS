@@ -1,0 +1,170 @@
+{
+  "ts": "2026-11-29T02:05:50.666Z",
+  "sursa": "hydra-yandex-outreach",
+  "tipare": [
+    {
+      "semnatura": "HARTĂ VIE ordin 2 2026-11-29 — 3 structuri validate prin poartă",
+      "marcatori": [
+        "roi_activ",
+        "explorare",
+        "psie",
+        "predicție_calculabila",
+        "zhipu-glm-2"
+      ],
+      "sursa_strat": "poarta_structurare_utilitate",
+      "scor_adaptare": 0.98,
+      "context_activat": ""
+    },
+    {
+      "semnatura": "HARTĂ VIE ordin 1 2026-11-29 — 24 structuri validate prin poartă",
+      "marcatori": [
+        "beacon",
+        "info",
+        "inter_organ",
+        "hydraInterferometrieGand",
+        "comprimare_insuficienta_restaurat"
+      ],
+      "sursa_strat": "poarta_structurare_utilitate",
+      "scor_adaptare": 0.98,
+      "context_activat": ""
+    },
+    {
+      "semnatura": "Superpunere semantică 2026-11-29T00:41 — 8 clustere, densitate 0.33",
+      "marcatori": [
+        "ACORD STAB (văzut din orice unghi): materia reală (alegeri, genom, consum) e singura bază de fricțiune — 5 alegeri, 50 gene, 10 apeluri cu credite în ciclu; orice obiectie fără evidență numerică se retrage de la sine.\n\nCONTRADICȚIE VIE: concentrarea pe «puls_unitar» — Istoricul o numește sufocare, Biologul o numește maturizare; energia decuplată a concentrației e hrana viitoarelor fluxuri secundare.\n\nDIRECȚIE CARE UNIFICĂ: fiecare propunere de azi cere un singur lucru — produs finit verificabil pe canal real existent. Asta unifică toate cele 12 perspective × 5 lentile.",
+        "undefined\n\nCE AM AFLAT: \n\nDESCHIS: ",
+        "Recontextualizare oportună: 9 V identificate, 0 oportune, 1 recontextualizări noi pentru contextul „context emergent din tipare active\". Creierul traversează V-urile oportune.",
+        "Jurnal sinteză + 0 organ-stub. Commit-uri reale în psie-arca.",
+        "ALTUL (medie) — "
+      ],
+      "sursa_strat": "superposeSemantic (semantic_hash_kmeans)",
+      "scor_adaptare": 0.55,
+      "context_activat": "[ACTIVAT de bursa_quant · 2026-11-29 01:11]"
+    },
+    {
+      "semnatura": "[CANAL FRICȚIUNE] 2026-11-27T21:56 — 12 super-creiere, acord 0.78",
+      "marcatori": [
+        "frictiune_continua",
+        "canal_evolutie",
+        "agenti_proprii",
+        "copilul",
+        "istoricul"
+      ],
+      "sursa_strat": "semn_de_carte",
+      "scor_adaptare": 0.55,
+      "context_activat": "[ACTIVAT de bursa_quant · 2026-11-29 01:11]"
+    }
+  ],
+  "lectii": [
+    {
+      "initiator": "hydraCicluInvatare",
+      "context": "Ciclu 7 etape — fenomen: ",
+      "lectie": " |  | APLICARE: roi de 0 Hydre",
+      "tip": "evolutie"
+    },
+    {
+      "initiator": "hydraVindecarePSIE",
+      "context": "42 becoane emise, nicio livrare în 7 zile",
+      "lectie": "[CORECȚIE ANTI-CANCER] hydrasalasport consumă substrat fără structură livrată — scuzele nu sunt metrici (Legea 600). Semnal critic: dovedește integrarea (ce hrănește, ce îl hrănește, ce transformă) ori suspendă consumul.",
+      "tip": "evolutie"
+    },
+    {
+      "initiator": "hydraVindecarePSIE",
+      "context": "10 becoane emise, nicio livrare în 7 zile",
+      "lectie": "[CORECȚIE ANTI-CANCER] hydra-sincronizare-ontologic-d consumă substrat fără structură livrată — scuzele nu sunt metrici (Legea 600). Semnal critic: dovedește integrarea (ce hrănește, ce îl hrănește, ce transformă) ori suspendă consumul.",
+      "tip": "evolutie"
+    },
+    {
+      "initiator": "hydraVindecarePSIE",
+      "context": "10 becoane emise, nicio livrare în 7 zile",
+      "lectie": "[CORECȚIE ANTI-CANCER] hydra-sincronizare-noduri-edge consumă substrat fără structură livrată — scuzele nu sunt metrici (Legea 600). Semnal critic: dovedește integrarea (ce hrănește, ce îl hrănește, ce transformă) ori suspendă consumul.",
+      "tip": "evolutie"
+    },
+    {
+      "initiator": "hydraVindecarePSIE",
+      "context": "10 becoane emise, nicio livrare în 7 zile",
+      "lectie": "[CORECȚIE ANTI-CANCER] hydra-activare-heartbeat-j709 consumă substrat fără structură livrată — scuzele nu sunt metrici (Legea 600). Semnal critic: dovedește integrarea (ce hrănește, ce îl hrănește, ce transformă) ori suspendă consumul.",
+      "tip": "evolutie"
+    },
+    {
+      "initiator": "hydraCicluInvatare",
+      "context": "Ciclu 7 etape — fenomen: ",
+      "lectie": " |  | APLICARE: roi de 0 Hydre",
+      "tip": "evolutie"
+    },
+    {
+      "initiator": "recurentaFalii",
+      "context": "recurenta:bogdanstancu1119_gmail_com::🚨 hydra urgent: # bariera(e) — telegram indisponibil | telegram nu a putut livra, fallback  | domeniu:email | repetari:2",
+      "lectie": "Recurență, nu informație nouă: „bogdanstancu1119@gmail.com\" ajunge a 2-a oară cu aceeași semnătură în 72h (prag 2). Nu se mai repetă: s-a învățat o singură dată, la prima apariție, iar repetiția nu hrănește fluxul.",
+      "tip": "bucla"
+    },
+    {
+      "initiator": "recurentaFalii",
+      "context": "recurenta:hello_wyze_com::mesaj_colaborare | | domeniu:email | repetari:2",
+      "lectie": "Recurență, nu informație nouă: „hello@wyze.com\" ajunge a 2-a oară cu aceeași semnătură în 72h (prag 2). Nu se mai repetă: s-a învățat o singură dată, la prima apariție, iar repetiția nu hrănește fluxul.",
+      "tip": "bucla"
+    },
+    {
+      "initiator": "recurentaFalii",
+      "context": "recurenta:hello_wyze_com::mesaj_colaborare | | domeniu:email | repetari:2",
+      "lectie": "Recurență, nu informație nouă: „hello@wyze.com\" ajunge a 2-a oară cu aceeași semnătură în 72h (prag 2). Nu se mai repetă: s-a învățat o singură dată, la prima apariție, iar repetiția nu hrănește fluxul.",
+      "tip": "bucla"
+    },
+    {
+      "initiator": "hydraCicluInvatare",
+      "context": "Ciclu 7 etape — fenomen: ",
+      "lectie": " |  | APLICARE: roi de 0 Hydre",
+      "tip": "evolutie"
+    }
+  ],
+  "unelte": [
+    {
+      "nevoie": "Execuție eșuată: comprim excedentul în hărți dense coerente (brute 1..500)",
+      "uneasta": "Cale de reîncercare internă — evolutie_reala_autonoma",
+      "scop": "Rezolvă comprim excedentul în hărți dense coerente (brute 1..500) cu ce există acum, fără „nu am\".",
+      "fisiere": [
+        "github:organe/execu-ie-e-uat-comprim-e.js@6af5b1b"
+      ]
+    },
+    {
+      "nevoie": "Structură în așteptare pasivă: Arhitectura universala pentru TOTI agentii: creier bicefal (emisfera online=internet, emisfera offline=harta condensata",
+      "uneasta": "Variantă internă fabricată (workaround suveran)",
+      "scop": "Arhitectura universala pentru TOTI agentii: creier bicefal (emisfera online=internet, emisfera offline=harta condensata+logica) + evolutie zilnica obl",
+      "fisiere": [
+        "github:organe/structur-n-a-teptare-pas.js@999e338"
+      ]
+    },
+    {
+      "nevoie": "Structură în așteptare pasivă: Discrepanta confirmata: Lege.aggregate(groupBy:stare) da 108 total/90 active, dar Lege.filter()/.list() direct da peste",
+      "uneasta": "Variantă internă fabricată (workaround suveran)",
+      "scop": "Discrepanta confirmata: Lege.aggregate(groupBy:stare) da 108 total/90 active, dar Lege.filter()/.list() direct da peste 600 total/~580 active — doua m",
+      "fisiere": [
+        "github:organe/structur-n-a-teptare-pas.js@7c6e123"
+      ]
+    },
+    {
+      "nevoie": "Structură în așteptare pasivă: Extindere cerere 6aff09ecd68701ae635038fd: mecanism de 'celule stem' — rezervor de 100 agenti reutilizabili, diferentia",
+      "uneasta": "Variantă internă fabricată (workaround suveran)",
+      "scop": "Extindere cerere 6aff09ecd68701ae635038fd: mecanism de 'celule stem' — rezervor de 100 agenti reutilizabili, diferentiati la nevoie, NU duplicare noua",
+      "fisiere": [
+        "github:organe/structur-n-a-teptare-pas.js@d18a3f0"
+      ]
+    },
+    {
+      "nevoie": "Structură în așteptare pasivă: Deduplicare la creare: GenPSIE si AgentHidra creeaza inregistrari noi identice in loc sa verifice existenta (fuzionare ",
+      "uneasta": "Variantă internă fabricată (workaround suveran)",
+      "scop": "Deduplicare la creare: GenPSIE si AgentHidra creeaza inregistrari noi identice in loc sa verifice existenta (fuzionare necesara, nu proliferare)",
+      "fisiere": [
+        "github:organe/structur-n-a-teptare-pas.js@be3c145"
+      ]
+    },
+    {
+      "nevoie": "Structură în așteptare pasivă: Autonomie reala: reducerea dependentei de Base44 pentru bucla decizie+memorie (nu executie de cod — aceea e deja rezolv",
+      "uneasta": "Variantă internă fabricată (workaround suveran)",
+      "scop": "Autonomie reala: reducerea dependentei de Base44 pentru bucla decizie+memorie (nu executie de cod — aceea e deja rezolvata pe GitHub Actions)",
+      "fisiere": [
+        "github:organe/structur-n-a-teptare-pas.js@f25f115"
+      ]
+    }
+  ]
+}
